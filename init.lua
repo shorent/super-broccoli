@@ -85,3 +85,8 @@ require('blink.cmp').setup({
     },
   }
 })
+
+-- lsp
+vim.lsp.enable({
+  'lua_ls'
+})
